@@ -11,7 +11,7 @@
 
 ## 怎么用
 
-1. 下载 `index.html` 到自己电脑上。
+1. 下载 `blizzard-authenticator.html` 到自己电脑上。
 2. 双击用浏览器打开（可以断网打开）。
 3. 粘贴 40 位十六进制密钥（只含 `0-9` 和 `a-f`，空格和横线会自动忽略）。
 4. 页面会显示当前 8 位动态码、下一个码和剩余秒数。
@@ -45,7 +45,7 @@
 
 ## 开发与测试
 
-项目只有一个 `index.html`，无依赖、无构建步骤。改完算法相关代码后跑一下测试向量：
+项目只有一个 `blizzard-authenticator.html`，无依赖、无构建步骤。改完算法相关代码后跑一下测试向量：
 
 ```bash
 npm test
@@ -66,10 +66,10 @@ node tests/test-vectors.mjs
 
 ```text
 .
-├── index.html              # 全部程序：界面 + SHA-1/HMAC/TOTP/Base32
+├── blizzard-authenticator.html  # 全部程序：界面 + SHA-1/HMAC/TOTP/Base32
 ├── tests/
-│   └── test-vectors.mjs    # 从 index.html 抽取算法函数跑测试向量
-├── package.json            # 仅提供 npm test 入口，无依赖
+│   └── test-vectors.mjs         # 从 blizzard-authenticator.html 抽取算法函数跑测试向量
+├── package.json                 # 仅提供 npm test 入口，无依赖
 ├── .gitignore
 ├── LICENSE
 └── README.md

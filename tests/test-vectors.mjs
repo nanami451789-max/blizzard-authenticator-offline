@@ -1,16 +1,16 @@
-// 从 index.html 里抽取算法函数，跑 RFC 6238 公开测试向量。
-// 如果重构了 index.html 里算法部分的函数名或标记注释，同步更新这里的抽取范围。
+// 从 blizzard-authenticator.html 里抽取算法函数，跑 RFC 6238 公开测试向量。
+// 如果重构了 blizzard-authenticator.html 里算法部分的函数名或标记注释，同步更新这里的抽取范围。
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
 const here = dirname(fileURLToPath(import.meta.url));
-const html = readFileSync(join(here, "..", "index.html"), "utf8");
+const html = readFileSync(join(here, "..", "blizzard-authenticator.html"), "utf8");
 
 const start = html.indexOf("function sha1");
 const end = html.indexOf("/* ---------- 界面 ---------- */");
 if (start < 0 || end < 0 || end <= start) {
-  console.error("FAIL: 没能在 index.html 里定位算法代码段");
+  console.error("FAIL: 没能在 blizzard-authenticator.html 里定位算法代码段");
   process.exit(1);
 }
 
