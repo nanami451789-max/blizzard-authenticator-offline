@@ -91,7 +91,17 @@
     background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
     padding:clamp(18px,5vw,24px); box-shadow:var(--shadow);
   }
-  .lead{font-size:13px; line-height:1.65; color:var(--muted); margin:0 0 18px}
+  .lead{font-size:13px; line-height:1.65; color:var(--muted); margin:0 0 12px}
+  .solo-note{
+    display:flex; align-items:flex-start; gap:8px; margin:0 0 18px; padding:10px 12px;
+    border-radius:11px; background:var(--accent-soft); color:var(--ink);
+    font-size:12.5px; line-height:1.65;
+  }
+  .solo-note svg{width:16px; height:16px; flex:none; margin-top:2px; color:var(--accent)}
+  .solo-note code{
+    padding:1px 5px; border:1px solid var(--line); border-radius:5px;
+    background:var(--surface); color:var(--accent); font-family:var(--mono); font-size:12px;
+  }
   .field{display:block; font-size:13px; font-weight:650; color:var(--ink); margin:0 0 8px 2px}
   .inputrow{
     display:flex; align-items:center; gap:4px; min-height:50px; padding:4px;
@@ -221,11 +231,18 @@
       </span>
       <h1>暴雪验证器</h1>
     </div>
-    <span class="badge"><i aria-hidden="true"></i>离线可用</span>
+    <span class="badge"><i aria-hidden="true"></i>单文件 · 离线可用</span>
   </header>
 
   <main class="card">
     <p class="lead">粘贴 40 位密钥，本地生成战网 8 位动态码。</p>
+    <p class="solo-note" role="note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <path d="M12 3v12m0 0 4.2-4.2M12 15l-4.2-4.2"/>
+        <path d="M4.5 16.5v2.2a1.8 1.8 0 0 0 1.8 1.8h11.4a1.8 1.8 0 0 0 1.8-1.8v-2.2"/>
+      </svg>
+      <span>只需下载 <code>index.html</code> 这一个文件，双击打开即可离线使用，无需安装。</span>
+    </p>
 
     <label class="field" for="secret">40 位密钥</label>
     <div class="inputrow">
