@@ -1,0 +1,1 @@
+{"description":"单文件离线 Battle.net 动态码生成器：40 位十六进制密钥 -> 8 位 TOTP 动态码","license":"MIT","name":"blizzard-authenticator-offline","private":true,"scripts":{"test":"node tests/test-vectors.mjs"},"version":"1.0.0"}
